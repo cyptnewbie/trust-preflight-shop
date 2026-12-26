@@ -1,0 +1,26 @@
+$ request: npm esbuild
+CAUTION — npm check
+asked: npm esbuild
+latest: 0.28.2, published 2026-08-08 (139 days ago); package created 2017-11-26 (3317 days ago)
+maintainers: 1 (esbuild)
+dependencies: 0, unpacked 144 KB, license MIT
+repo: https://github.com/evanw/esbuild
+downloads last week: 448,362,705
+✓ latest version has stood 139 days
+! runs code at install time: postinstall = "node install.js"
+! single maintainer — one phished account owns this package
+✓ 448,362,705 downloads last week
+checked live in 1.8s · Trust Preflight
+
+$ request: https://bit.ly/3example
+DO NOT TRUST YET — link check
+asked: https://bit.ly/3example
+chain (2 hops): 301 bit.ly/3example → 404 websitedoctors.blogspot.com/2010/11/best-search-engine-optimization-seo.html
+lands on: http://websitedoctors.blogspot.com/2010/11/best-search-engine-optimization-seo.html
+domain blogspot.com: registered 2000-07-31 (9643 days ago), expires 2027-07-31
+! final page answers HTTP 404
+! bit.ly is a shortener — the real destination was hidden until now
+✗ redirect drops https to plain http
+! final page is not https
+✓ domain age 9643 days
+checked live in 5.3s · Trust Preflight
